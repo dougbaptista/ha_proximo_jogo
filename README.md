@@ -144,3 +144,9 @@ Este projeto não tem ligação com o Grupo Globo.
 ## Vídeos e canal
 
 Tutoriais de Home Assistant em português no canal [Doug Smart Home](https://www.youtube.com/@dougsmarthome) e em [dougsmarthome.com.br](https://dougsmarthome.com.br).
+
+## Créditos e licença
+
+Criado por [Douglas Baptista](https://dougsmarthome.com.br) (Doug Smart Home).
+Licença [Apache 2.0](LICENSE). Se fizer fork ou redistribuir, mantenha o arquivo
+[NOTICE](NOTICE) e indique que o projeto se baseia neste, com link para o original.
